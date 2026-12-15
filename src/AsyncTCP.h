@@ -44,7 +44,7 @@ extern "C" {
 #endif
 
 #ifndef CONFIG_ASYNC_TCP_STACK_SIZE
-#define CONFIG_ASYNC_TCP_STACK_SIZE 4096
+#define CONFIG_ASYNC_TCP_STACK_SIZE 8192  // Z2S: upstream 16384; 4096 left only ~0.4 KB free
 #endif
 
 #ifndef CONFIG_ASYNC_TCP_PRIORITY
